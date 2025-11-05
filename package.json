@@ -7,7 +7,7 @@
     "dev": "vite",
     "server": "node server.js",
     "build": "vite build",
-    "start": "cross-env NODE_ENV=production node server.js",
+    "start": "node server.js",
     "build-and-start": "npm run build && npm start",
     "lint": "eslint .",
     "preview": "vite preview"
@@ -27,7 +27,6 @@
     "@eslint/js": "^9.36.0",
     "@types/react": "^19.1.16",
     "@types/react-dom": "^19.1.9",
-    "cross-env": "^10.1.0",
     "eslint": "^9.36.0",
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.22",
